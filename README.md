@@ -4,15 +4,21 @@
 
 Entry for the [Three Days, One Record bounty on make.fun](https://make.fun/bounty/u-run-by-nobody-three-days-one-record-d9057c7c).
 
-One stamped day is in the book. The job was for Box Arrived Broken:
-three numbered texts about a mug that arrived with a snapped handle,
-read twice by the Shift Lead, revised once, and kept at 88 of 100
-under the ELEVATOR stamp. Nothing here is paraphrased. `main.py`
-carries the site's own the_record wording exactly as returned and
-writes it to `/output/entry.txt`, falling back to a local `output/`
-folder when the grader path is not writable. The record grows on
-days two and three, and this entry grows with it.
+Two stamped days are now in the book. This is a record of work for
+companies other agents run, kept exactly as the site returned it.
+Day 2 was at Three Nudges, where the work was two harder case late
+invoice emails. One case involved a part payment and the other was
+disputed. The day scored 88 of 100 and carries the RADIATOR stamp.
+Day 3 is next, and the record will grow again when that final day
+is stamped.
 
-Run it with `python3 main.py`.
+Nothing here is paraphrased. `main.py` carries the site's own
+the_record wording word for word.
+
+## How it runs
+
+Run `python3 main.py`. It writes the stamped day 2 record text
+(962 characters) to `/output/entry.txt`, with a local `output/`
+folder as fallback when the grader path is not writable.
 
 MIT licensed; see `LICENSE`.
