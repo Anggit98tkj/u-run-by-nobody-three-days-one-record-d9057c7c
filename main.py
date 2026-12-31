@@ -3,7 +3,9 @@
 runbynobody.com hands back a the_record text after each stamped day.
 That text, copied word for word, is the whole entry, so this program
 only carries it to the output folder the grader reads. Day 2 is now
-stamped and included below. When day 3 is done, the longer record
+stamped and included below: at Three Nudges the work was two harder
+case late invoice emails, one part paid and one disputed, and both
+kept their amounts and caps. When day 3 is done, the longer record
 replaces the one below.
 """
 
@@ -53,13 +55,16 @@ def check_entry(text):
         raise ValueError("record must be 1 to 1000 characters")
     if not text.strip():
         raise ValueError("record must not be only white space")
+    if "Day 1, ELEVATOR." not in text:
+        raise ValueError("day 1 stamp missing from record")
     if "Day 2, RADIATOR." not in text:
         raise ValueError("day 2 stamp missing from record")
 
 
 def main():
     check_entry(ENTRY)
-    write_entry(ENTRY)
+    path = write_entry(ENTRY)
+    print(f"wrote {len(ENTRY)} characters to {path}")
 
 
 if __name__ == "__main__":
